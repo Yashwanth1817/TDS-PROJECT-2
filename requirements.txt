@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+pydantic[email]
+playwright
+beautifulsoup4
+pandas
+numpy
+pypdf
+openpyxl
+matplotlib
+tenacity
+openai
